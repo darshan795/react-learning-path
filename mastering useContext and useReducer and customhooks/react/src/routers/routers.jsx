@@ -72,14 +72,16 @@ function About(){
     const [search,setSearchParams]=useSearchParams();
     const [btn,setClick ]=useState(0);
     const handleClick=()=>{
-        //this is the  game motherfucker !!
+        //this is   
         setClick((prev)=>prev+1);
-        setSearchParams({category:"motherfucker "});
+        setSearchParams({category:"course",year:"year"});
     }
    
 
     useEffect(()=>{
         const category=search.get("category");
+        const course=search.get("course");
+
         console.log(category);
 
     },[search]);

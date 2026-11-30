@@ -12,8 +12,11 @@
 
   import Exercise7 from './components/Exercise7';
   import Signup from './components/Exercise8';
+
+  import Exercise9 from './components/Exercise9';
   
-  
+  import Exercise10 from './components/Exercise10';
+  import Api from './api-integration/file1';
   
   const userContext=createContext();
 
@@ -34,7 +37,7 @@
     return (
 
      <>
-    <Exercise7/>
+    <Api/>
      </>
 
     
