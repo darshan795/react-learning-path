@@ -17,6 +17,8 @@
   
   import Exercise10 from './components/Exercise10';
   import Api from './api-integration/file1';
+
+  import DashBoard from './day7/file1';
   
   const userContext=createContext();
 
@@ -37,7 +39,7 @@
     return (
 
      <>
-    <Api/>
+    <DashBoard/>
      </>
 
     
