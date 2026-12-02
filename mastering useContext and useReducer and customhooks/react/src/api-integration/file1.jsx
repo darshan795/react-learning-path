@@ -3,6 +3,84 @@ import React from 'react'
 import {useState,useEffect} from "react";
 
 
+
+
+
+
+
+
+
+/*
+======================== DAY 6: TANSTACK QUERY (useQuery) ========================
+
+1. useQuery:
+   - Used to fetch, cache, and manage server data.
+   - Handles loading, success, and error states.
+
+2. queryKey:
+   - A unique key used to identify and cache a query.
+   - Example: ["users"]
+
+3. queryFn:
+   - The function responsible for fetching data.
+   - TanStack Query calls this function automatically.
+
+4. Important properties returned by useQuery:
+   - data      -> Stores the fetched data.
+   - isLoading -> Indicates initial loading state.
+   - error     -> Stores error information if the request fails.
+
+5. Fetching data using Fetch API:
+   - fetch(url) sends an HTTP request.
+   - response.ok checks whether the HTTP response was successful.
+   - response.json() converts JSON into JavaScript data.
+   - return sends the fetched data to TanStack Query.
+
+6. Fetching data using Axios:
+   - axios.get(url) sends a GET request.
+   - response.data contains the response body.
+   - Axios automatically throws errors for HTTP error status codes.
+
+7. Error handling:
+   - try     -> Contains code that might cause an error.
+   - catch    -> Handles the error if one occurs.
+   - throw    -> Re-throws the error so TanStack Query can detect it.
+
+8. Conditional rendering:
+   - Check isLoading before rendering data.
+   - Check error to display an error message.
+   - Render data only when it is available.
+
+9. Rendering fetched data:
+   - map() is used to iterate over fetched arrays.
+   - key is required to uniquely identify rendered list elements.
+
+10. Fetch vs Axios:
+    - Fetch is built into JavaScript.
+    - Axios is an external library.
+    - Fetch requires response.json().
+    - Axios uses response.data.
+    - Fetch requires manual response.ok checking.
+    - Axios automatically rejects HTTP error status codes.
+
+KEY TAKEAWAY:
+TanStack Query manages the fetching state, caching, and server data.
+Fetch or Axios is responsible for making the actual HTTP request.
+
+===============================================================================
+*/
+
+
+
+
+
+
+
+
+
+
+
+
 //Api integration 
 //application programming interface 
 // allows two application  to communicate with each other 
