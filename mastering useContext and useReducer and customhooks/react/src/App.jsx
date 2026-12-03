@@ -19,7 +19,7 @@
   import Api from './api-integration/file1';
 
   import DashBoard from './day7/file1';
-  
+  import Home from "./day8/Home"
   const userContext=createContext();
 
 
@@ -39,7 +39,7 @@
     return (
 
      <>
-    <DashBoard/>
+    <Home/>
      </>
 
     
