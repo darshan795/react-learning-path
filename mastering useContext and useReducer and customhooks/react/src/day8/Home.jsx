@@ -1,9 +1,11 @@
 import React from 'react'
-//this  will be the main page for the  project demonstrations mother fucker!!!
-import { BrowserRouter,Routes,Route } from 'react-router'
 
-import {Box,BriefcaseBusiness} from "lucide-react";
-//this is the section that we are  going to have mother fucker !!
+import { BrowserRouter,Routes,Route,Outlet,NavLink } from 'react-router'
+
+import {Box,BriefcaseBusiness, Section} from "lucide-react";
+import Product from './Product';
+import ProductPage from './ProductPage';
+import "../App.css";
 
 function Navbar(){
     return (<>
@@ -16,11 +18,11 @@ function Navbar(){
        
         <div className="pages flex gap-2">
             <div className="home  font-[500] text-[13px] border-b border-transparent  hover:border-black flex items-center transition duration-300">
-                Home
+               <NavLink to="/">Home</NavLink>
 
             </div>
             <div className="products font-[500] text-[13px] border-b border-transparent  hover:border-black flex items-center transition duration-300">
-                Products
+               <NavLink to="/products">Product</NavLink>
 
             </div>
             <div className="categories  font-[500] text-[13px] border-b border-transparent  hover:border-black flex items-center transition duration-300">
@@ -45,22 +47,98 @@ function Navbar(){
 
 function Layout(){
 
-    return <>
-        <BrowserRouter>
-        <Routes>
-            
-        </Routes>
-        </BrowserRouter>
+        return <> 
+
+        <Navbar/>
+        <Outlet/>    
             
     </>
     
 }
+function Dashboard(){
+    return <>
+    
+    
+    <div className="home   h-[calc(100vh-49px)] overflow-y-auto hide-scrollbar ">
+        <Section1/>
+        <Section2/>
+        <Section3/>
+    </div>
+    
+    
+    </>
 
+
+
+
+
+
+
+}
+
+
+function Section1(){
+
+    return <>
+        <div className="section1 w-full h-screen snap-start ">
+            <div className="details">
+                <div className="header">
+                    Thoughtful objects for work and home
+
+
+
+                </div>
+                <div className="details">
+                    Discover precision-built audio gear,architectural lighting, and everyday
+                    essentials designed to last and bring calm  clarity to your daily routine
+
+                </div>
+
+                <div className="btns">
+
+                </div>
+            </div>
+
+            <div className="image">
+
+            </div>
+            
+            </div>    
+    </>
+}
+
+function Section2(){
+    return <>
+    <div className="section2 w-full h-screen snap-start bg-blue-200">
+
+
+    </div>
+    </>
+}
+
+function Section3(){
+    return <>
+    <div className="section3 w-full h-screen  snap-start bg-pink-300"></div>
+    </>
+}
 function Main(){
 
     return( 
     <>
-        <Navbar/>
+       
+        <Routes>
+                <Route path="/" element={<Layout/>}>
+                <Route index element={<Dashboard/>}/>
+
+                <Route path="products" element={<Product/>}/>
+                <Route path="products/:id" element={<ProductPage/>}/>
+                
+
+                
+                </Route>
+
+        </Routes>
+        
     </>)
 }
 
